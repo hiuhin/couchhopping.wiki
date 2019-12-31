@@ -47,7 +47,7 @@
 | `id`     | integer | not null, primary key |
 | `author_id`     | integer   |   not null, indexed, foreign_key |
 | `recipient_id`     | integer   |   not null, indexed, foreign_key |
-| body | string | not null |
+| `body` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `author_id` references `users`
