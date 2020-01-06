@@ -34,6 +34,7 @@
 | `status` | string | not null |
 |`start` | date | not null |
 |`end` | date | not null |
+|`message` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
@@ -51,6 +52,7 @@
 | `status` | string | not null |
 |`start` | date | not null |
 |`end` | date | not null |
+|`message` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
