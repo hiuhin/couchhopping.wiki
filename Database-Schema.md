@@ -60,7 +60,7 @@
 * `city_id` references `cities`
 * status includes "Pending" and "Accepted"
 
-## `reviews`
+## `references`
 
 | **column name** | **data type** | **details**  |
 | ------------- |:-------------:| -----|
