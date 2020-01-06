@@ -4,19 +4,19 @@
     users: {
       1: {
         id: 1,
-        username: "username1",
+        email: "email1",
         name: "Firstname1 Lastname1",
         status: "Accepting Guests",
       },
       2: {
         id: 2,
-        username: "username2",
+        email: "email2",
         name: "Firstname2 Lastname2",
         status: "Accepting Guests",
       },
       3: {
         id: 3,
-        username: "username3",
+        email: "email3",
         name: "Firstname3 Lastname3",
         status: "Not Accepting Guests",
       }
