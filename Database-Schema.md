@@ -47,7 +47,7 @@
 | `id`     | integer | not null, primary key |
 | `user_id`     | integer   |   not null, indexed, foreign_key |
 | `host_id`     | integer   |   indexed, foreign_key |
-| `spot_id`     | integer   |   not null, indexed, foreign_key |
+| `city_id`     | integer   |   not null, indexed, foreign_key |
 | `status` | string | not null |
 |`start` | date | not null |
 |`end` | date | not null |
@@ -55,6 +55,7 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 * `host_id` references `users`
+* `city_id` references `cities`
 * status includes "Pending" and "Accepted"
 
 ## `reviews`
