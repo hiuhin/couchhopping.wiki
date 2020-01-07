@@ -10,7 +10,8 @@
         status: "Accepting Guests",
         age: 18,
         job: "student",
-        about_me: "This is information about me."
+        about_me: "This is information about me.",
+        city_id: 1
       },
       2: {
         id: 2,
@@ -20,7 +21,8 @@
         status: "Accepting Guests",
         age: 30,
         job: "accountant",
-        about_me: "Blah Blah Blah."
+        about_me: "Blah Blah Blah.",
+        city_id: 2
       },
       3: {
         id: 3,
@@ -30,7 +32,8 @@
         status: "Not Accepting Guests",
         age: 52,
         job: "retired",
-        about_me: "I am bored and ready to host."
+        about_me: "I am bored and ready to host.",
+        city_id: 3
       }
     },
     spots: {
