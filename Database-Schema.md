@@ -4,7 +4,7 @@
 | ------------- |:-------------:| -----|
 | `id`     | integer | not null, primary key |
 | `username`     | string   |   not null, indexed, unique |
-| `city_id .   | integer  | not null, indexed, foreign key |
+| `city_id`    | integer  | not null, indexed, foreign key |
 | `email`     | string   |   not null, indexed, unique |
 | `name` | string | not null |
 | `status` | string | not null |
