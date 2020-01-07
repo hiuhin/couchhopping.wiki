@@ -4,7 +4,6 @@
 | ------------- |:-------------:| -----|
 | `id`     | integer | not null, primary key |
 | `username`     | string   |   not null, indexed, unique |
-| `city_id`    | integer  | not null, indexed, foreign key |
 | `email`     | string   |   not null, indexed, unique |
 | `name` | string | not null |
 | `status` | string | not null |
@@ -13,6 +12,7 @@
 | `age`     | integer | |
 | `job`     | integer | |
 | `about_me`     | text | |
+| `city_id`    | integer  | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * city_id references `cities`
