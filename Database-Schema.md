@@ -10,7 +10,7 @@
 | `password_digest` |   string    |  not null |
 | `session_token` | string | not null, indexed, unique|
 | `age`     | integer | |
-| `job`     | integer | |
+| `job`     | string | |
 | `about_me`     | text | |
 | `city_id`    | integer  | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
