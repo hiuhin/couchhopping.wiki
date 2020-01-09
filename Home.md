@@ -1,1 +1,1 @@
-Welcome to the couchsearching wiki!
+https://couchhopping.herokuapp.com/#/
