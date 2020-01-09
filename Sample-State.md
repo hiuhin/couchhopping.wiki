@@ -141,6 +141,7 @@
     }
   },
   ui: {
+    modal: null/"",
     loading: true/false
   },
   errors: {
