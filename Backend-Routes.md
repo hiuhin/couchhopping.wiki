@@ -13,6 +13,10 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
+### **`spots`**
+* GET /api/spots/:id - return a spot
+* PATCH /api/spots/:id - edit a spot
+
 ### **`cities`**
 
 * GET /api/cities - returns cities
